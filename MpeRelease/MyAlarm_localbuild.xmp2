@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackageClass xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Version>2.0</Version>
+  <Groups>
+    <Items>
+      <GroupItem Name="PluginDLL">
+        <ParentGroup />
+        <DisplayName>Alarm plugin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>PluginDLL</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\bin\Release\MyAlarm.dll</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{61ffa848-0e91-4e19-a742-f4798b502796}-MyAlarm.dll</ZipFileName>
+              <DestinationFilename>%Plugins%\windows\MyAlarm.dll</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="GenericSkin">
+        <ParentGroup />
+        <DisplayName>Generic Skin</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>GenericSkin</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Skin\GenericSkin\myalarm.xml</LocalFileName>
+              <ZipFileName>Installer{GenericSkinFile}\{4759db49-17be-4775-9ec1-08dd946e977c}-myalarm.xml</ZipFileName>
+              <DestinationFilename>%Skin%\[DEFAULT]\myalarm.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Skin\GenericSkin\myalarmdetails.xml</LocalFileName>
+              <ZipFileName>Installer{GenericSkinFile}\{4ff796b9-42c7-4014-8009-4dca92629249}-myalarmdetails.xml</ZipFileName>
+              <DestinationFilename>%Skin%\[DEFAULT]\myalarmdetails.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Skin\GenericSkin\Media\alarm_logo.png</LocalFileName>
+              <ZipFileName>Installer{GenericSkinFile}\{9bf4c7fe-1ab3-4b51-b31b-dd32c6632d70}-alarm_logo.png</ZipFileName>
+              <DestinationFilename>%Skin%\[DEFAULT]\Media\alarm_logo.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Skin\GenericSkin\Media\hover_my alarm.png</LocalFileName>
+              <ZipFileName>Installer{GenericSkinFile}\{f56ff42e-ae40-433e-8dc5-242d03385736}-hover_my alarm.png</ZipFileName>
+              <DestinationFilename>%Skin%\[DEFAULT]\Media\hover_my alarm.png</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+      <GroupItem Name="Languages">
+        <ParentGroup />
+        <DisplayName>Language files</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Languages</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\da.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c632699c-dc63-4b25-bc05-459b73a48f2d}-da.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\da.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\de.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{2f7eafcb-9994-497f-9acc-dc72956425be}-de.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\de.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\es.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c1797f4d-06f9-4b96-afeb-6c0497bf2f82}-es.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\es.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\fr.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{eec0cc87-c5f9-4b44-b81f-c89c12fc481e}-fr.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\fr.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\he.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{75154c32-bcaf-49e0-a187-48a4b149ee43}-he.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\he.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\it.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{da1a324c-fcb5-4e65-80b0-793d3c9f3073}-it.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\it.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\nl.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c02ba244-8869-43fb-bd25-63aad0e1292d}-nl.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\nl.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\ru.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{335ab55f-8caf-4598-a2f2-73fe474cd53c}-ru.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\ru.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\sv.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{61d65a07-e970-4b46-b956-686c8018e10f}-sv.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\sv.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\MyAlarm\Language\en.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{0efdf4d4-a91f-4256-b885-03c26388deb3}-en.xml</ZipFileName>
+              <DestinationFilename>%Language%\MyAlarm\en.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
+    </Items>
+  </Groups>
+  <Sections>
+    <Items>
+      <SectionItem Guid="f0362948-b736-42d5-a47f-d575cc6896ae" Name="Welcome Screen" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>Welcome to the Extension Installer for [Name]</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Description">
+              <Value>This will install [Name] version [Version] on your computer.
+It is recommended that you close all other applications before continuing.
+Click Next to continue or Cancel to exit Setup.</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Welcome Screen</PanelName>
+        <WizardButtonsEnum>NextCancel</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="435504e4-fc4e-4f9a-8950-23d5348d86f7" Name="Install Section" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header Title">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Header title</Description>
+            </SectionParam>
+            <SectionParam Name="Header description">
+              <Value />
+              <ValueType>String</ValueType>
+              <Description>Description of section, shown in under section title</Description>
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items>
+            <ActionItem Name="InstallFiles" ActionType="InstallFiles" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+            <ActionItem Name="ClearSkinCache" ActionType="ClearSkinCache" ConditionGroup="" Condition="None">
+              <Params>
+                <Items />
+              </Params>
+              <ExecuteLocation>AfterPanelShow</ExecuteLocation>
+            </ActionItem>
+          </Items>
+        </Actions>
+        <IncludedGroups>
+          <string>PluginDLL</string>
+          <string>GenericSkin</string>
+          <string>Languages</string>
+        </IncludedGroups>
+        <PanelName>Install Section</PanelName>
+        <WizardButtonsEnum>Next</WizardButtonsEnum>
+      </SectionItem>
+      <SectionItem Guid="76ad7afb-a595-4dd2-8cf6-a23f12a37b1d" Name="Setup Complete" ConditionGroup="" Condition="None">
+        <Params>
+          <Items>
+            <SectionParam Name="Header text">
+              <Value>The Extension Installer Wizard has successfully installed [Name].</Value>
+              <ValueType>String</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Left part image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description />
+            </SectionParam>
+            <SectionParam Name="Header image">
+              <Value />
+              <ValueType>File</ValueType>
+              <Description>Image in upper right part</Description>
+            </SectionParam>
+          </Items>
+        </Params>
+        <Actions>
+          <Items />
+        </Actions>
+        <IncludedGroups />
+        <PanelName>Setup Complete</PanelName>
+        <WizardButtonsEnum>Finish</WizardButtonsEnum>
+      </SectionItem>
+    </Items>
+  </Sections>
+  <Dependencies>
+    <Items>
+      <DependencyItem>
+        <Type>MediaPortal</Type>
+        <Id />
+        <MinVersion>
+          <Major>1</Major>
+          <Minor>1</Minor>
+          <Build>7</Build>
+          <Revision>0</Revision>
+        </MinVersion>
+        <MaxVersion>
+          <Major>*</Major>
+          <Minor>*</Minor>
+          <Build>*</Build>
+          <Revision>*</Revision>
+        </MaxVersion>
+        <WarnOnly>true</WarnOnly>
+        <Message>Requires MediaPortal 1.1.7.0 or higher!</Message>
+        <Name>MediaPortal</Name>
+        <Condition>None</Condition>
+      </DependencyItem>
+    </Items>
+  </Dependencies>
+  <PluginDependencies>
+    <Items>
+      <PluginDependencyItem AssemblyName="MyAlarm.dll">
+        <CompatibleVersion>
+          <Items>
+            <CompatibleVersionItem>
+              <MinRequiredVersion>1.39.0.0</MinRequiredVersion>
+              <DesignedForVersion>1.39.0.0</DesignedForVersion>
+            </CompatibleVersionItem>
+          </Items>
+        </CompatibleVersion>
+        <SubSystemsUsed>
+          <Items>
+            <SubSystemItem Name="MP.SkinEngine" />
+          </Items>
+        </SubSystemsUsed>
+      </PluginDependencyItem>
+    </Items>
+  </PluginDependencies>
+  <GeneralInfo>
+    <Name>MyAlarm</Name>
+    <Id>be65661e-0603-4551-99ec-b27234c08403</Id>
+    <Author>SilentException, chefkoch</Author>
+    <HomePage>http://wiki.team-mediaportal.com/Extensions-Plugins/MyAlarm</HomePage>
+    <ForumPage>http://forum.team-mediaportal.com/myalarm-t76551.html</ForumPage>
+    <UpdateUrl>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=51&amp;cf_id=52</UpdateUrl>
+    <Version>
+      <Major>3</Major>
+      <Minor>0</Minor>
+      <Build>0</Build>
+      <Revision>0</Revision>
+    </Version>
+    <ExtensionDescription>The MyAlarm plugin can be used to wake you up at a specified time.
+It can display a reminder message, play sound files or a playlist at this time.
+It is a MediaPortal process plugin and works with a MediaPortal-only, MediaPortal SingleSeat (MP+TVClient+TVServer) and MediaPortal MultiSeat (MP+TVClient) installation.
+
+Extended settings to customize the bahviour of the plugin when user stops alarm or track/playlist reached the end.
+It is optional to disable scrobbling of music tracks while an alarm is active, to prevent  scrobbling the same track(s) multiple times.</ExtensionDescription>
+    <VersionDescription>This is the initial release of v3 of the MyAlarm plugin.
+
+- added support for PowerScheduler client plugin (includes support of TVServer)
+
+- reworked configuration
+- reworked userinterface, using dialog to select files and playlists
+- added option to disable audioscrobbler for during alarm media playback
+- huge amount of bug fixes, thx to SilentException</VersionDescription>
+    <DevelopmentStatus>Stable</DevelopmentStatus>
+    <OnlineLocation>http://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=51&amp;cf_id=24</OnlineLocation>
+    <ReleaseDate>2026-12-16T01:27:12.5940334+01:00</ReleaseDate>
+    <Tags>alarm, wecker, wakeup</Tags>
+    <PlatformCompatibility>x86</PlatformCompatibility>
+    <Location>C:\OpenCode\SPlugins\src\MyAlarm\MpeRelease\MyAlarm.mpe1</Location>
+    <Params>
+      <Items>
+        <SectionParam Name="Icon">
+          <Value>..\MyAlarm\Alarm.png</Value>
+          <ValueType>File</ValueType>
+          <Description>The icon file of the package (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Online Icon">
+          <Value>http://mp-plugins.svn.sourceforge.net/viewvc/mp-plugins/trunk/plugins/MyAlarm/MyAlarm/Alarm.png</Value>
+          <ValueType>String</ValueType>
+          <Description>The icon file of the package stored online (jpg,png,bmp)</Description>
+        </SectionParam>
+        <SectionParam Name="Configuration file">
+          <Value>%Plugins%\windows\MyAlarm.dll</Value>
+          <ValueType>Template</ValueType>
+          <Description>The file used to configure the extension.
+ If have .exe extension the will be executed
+ If have .dll extension used like MP plugin configuration</Description>
+        </SectionParam>
+        <SectionParam Name="Online Screenshots">
+          <Value />
+          <ValueType>String</ValueType>
+          <Description>Online stored screenshot urls separated by ; </Description>
+        </SectionParam>
+        <SectionParam Name="Force to uninstall on update">
+          <Value>NO</Value>
+          <ValueType>Bool</ValueType>
+          <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
+        </SectionParam>
+      </Items>
+    </Params>
+  </GeneralInfo>
+  <UniqueFileList>
+    <Items>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\bin\Release\MyAlarm.dll</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{61ffa848-0e91-4e19-a742-f4798b502796}-MyAlarm.dll</ZipFileName>
+        <DestinationFilename>%Plugins%\windows\MyAlarm.dll</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Skin\GenericSkin\myalarm.xml</LocalFileName>
+        <ZipFileName>Installer{GenericSkinFile}\{4759db49-17be-4775-9ec1-08dd946e977c}-myalarm.xml</ZipFileName>
+        <DestinationFilename>%Skin%\[DEFAULT]\myalarm.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Skin\GenericSkin\myalarmdetails.xml</LocalFileName>
+        <ZipFileName>Installer{GenericSkinFile}\{4ff796b9-42c7-4014-8009-4dca92629249}-myalarmdetails.xml</ZipFileName>
+        <DestinationFilename>%Skin%\[DEFAULT]\myalarmdetails.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Skin\GenericSkin\Media\alarm_logo.png</LocalFileName>
+        <ZipFileName>Installer{GenericSkinFile}\{9bf4c7fe-1ab3-4b51-b31b-dd32c6632d70}-alarm_logo.png</ZipFileName>
+        <DestinationFilename>%Skin%\[DEFAULT]\Media\alarm_logo.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="GenericSkinFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1>aMPed;aMPed-svn,Black Glass,Black Glass Nova</Param1>
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Skin\GenericSkin\Media\hover_my alarm.png</LocalFileName>
+        <ZipFileName>Installer{GenericSkinFile}\{f56ff42e-ae40-433e-8dc5-242d03385736}-hover_my alarm.png</ZipFileName>
+        <DestinationFilename>%Skin%\[DEFAULT]\Media\hover_my alarm.png</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\da.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c632699c-dc63-4b25-bc05-459b73a48f2d}-da.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\da.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\de.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{2f7eafcb-9994-497f-9acc-dc72956425be}-de.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\de.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\es.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c1797f4d-06f9-4b96-afeb-6c0497bf2f82}-es.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\es.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\fr.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{eec0cc87-c5f9-4b44-b81f-c89c12fc481e}-fr.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\fr.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\he.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{75154c32-bcaf-49e0-a187-48a4b149ee43}-he.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\he.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\it.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{da1a324c-fcb5-4e65-80b0-793d3c9f3073}-it.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\it.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\nl.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{c02ba244-8869-43fb-bd25-63aad0e1292d}-nl.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\nl.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\ru.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{335ab55f-8caf-4598-a2f2-73fe474cd53c}-ru.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\ru.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\sv.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{61d65a07-e970-4b46-b956-686c8018e10f}-sv.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\sv.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="false" Modified="false" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName>..\MyAlarm\Language\en.xml</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{0efdf4d4-a91f-4256-b885-03c26388deb3}-en.xml</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm\en.xml</DestinationFilename>
+      </FileItem>
+      <FileItem InstallType="CopyFile" SystemFile="true" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>OverwriteIfOlder</UpdateOption>
+        <LocalFileName>..\MyAlarm\Alarm.png</LocalFileName>
+        <ZipFileName>Installer{CopyFile}\{a0691d74-edd5-45ee-bbb2-707f3ce4396f}-Alarm.png</ZipFileName>
+        <DestinationFilename />
+      </FileItem>
+    </Items>
+  </UniqueFileList>
+  <ProjectSettings>
+    <FolderGroups>
+      <FolderGroup InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{CopyFile}\{5d36aaf8-e44a-4fa5-8539-e34e55159b53}-</ZipFileName>
+        <DestinationFilename>%Language%\MyAlarm</DestinationFilename>
+        <Folder>..\MyAlarm\Language</Folder>
+        <Group>Languages</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+      <FolderGroup InstallType="GenericSkinFile" SystemFile="false" Modified="true" Condition="None">
+        <Param1 />
+        <UpdateOption>AlwaysOverwrite</UpdateOption>
+        <LocalFileName />
+        <ZipFileName>Installer{GenericSkinFile}\{a0d09d0f-2573-463e-911e-6e79b74250c5}-</ZipFileName>
+        <DestinationFilename>%Skin%\[DEFAULT]\</DestinationFilename>
+        <Folder>..\MyAlarm\Skin\GenericSkin</Folder>
+        <Group>GenericSkin</Group>
+        <Recursive>true</Recursive>
+      </FolderGroup>
+    </FolderGroups>
+    <ProjectFilename>MyAlarm_localbuild.xmp2</ProjectFilename>
+    <UpdatePath1>D:\MediaPortal\mp-plugins\trunk\plugins\MyAlarm\MpeRelease\update.xml</UpdatePath1>
+    <UpdatePath2 />
+    <UpdatePath3 />
+  </ProjectSettings>
+  <IsSkin>false</IsSkin>
+</PackageClass>

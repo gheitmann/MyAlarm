@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- Nederlands (nl) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+  <!-- D -->
+  <string Field="Date">Datum</string>
+  <!-- E -->
+  <string Field="Enabled">Wekker Aan/Uit</string>
+  <string Field="EnabledOnTheseDays">Inschakelen op deze dagen</string>
+  <string Field="Error">Fout</string>
+  <!-- F -->
+  <string Field="FadeInVolume">Volume langzaam verhogen</string>
+  <!-- R -->
+  <string Field="Recurring">Herhalen</string>
+  <!-- T -->
+  <string Field="Time">Alarmtijd</string>
+  <!-- W -->
+  <string Field="WakeupPC">Computer aanzetten</string>
+</strings>
