@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- Swedish (sv) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+  <!-- D -->
+  <string Field="Date">Datum</string>
+  <!-- E -->
+  <string Field="Enabled">Alarm på</string>
+  <string Field="EnabledOnTheseDays">Gäller dessa dagar</string>
+  <string Field="Error">Fel</string>
+  <!-- F -->
+  <string Field="FadeInVolume">Tona in volym</string>
+  <!-- R -->
+  <string Field="Recurring">Återkommande</string>
+  <!-- T -->
+  <string Field="Time">Alarmtid</string>
+  <!-- W -->
+  <string Field="WakeupPC">Väck datorn för detta larm</string>
+</strings>

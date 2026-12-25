@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- English (en) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+	<!-- A -->
+	<string Field="Alarm">Alarm</string>
+	<string Field="AlarmDetails">Alarm Details</string>
+	<string Field="AlarmWasModified">Alarm was modified.</string>
+	<string Field="AlarmDate">Alarm Date</string>
+	<string Field="AlarmTime">Alarm Time</string>
+	<string Field="AlarmDisabled">Alarm Off</string>
+	<string Field="AlarmEnabled">Alarm On</string>
+	<!-- C -->
+	<string Field="CancelAlarm">Cancel</string>
+	<!-- D -->
+	<string Field="DeleteAlarm">Delete</string>
+	<string Field="DoYouWantToSaveIt">Do you want to save it?</string>
+	<!-- E -->
+	<string Field="EnabledOnTheseDays">Enabled on these days</string>
+	<string Field="Error">Error</string>
+	<string Field="EditAlarm">Edit</string>
+	<string Field="ErrorLoadingPlaylist">Error loading playlist:\n{0}</string>
+	<string Field="ErrorPlayingFile">Error when trying to play:\n{0}</string>
+	<!-- F -->
+	<string Field="FadeInVolume">Fade-in Volume</string>
+	<string Field="File">File</string>
+	<string Field="FileDoesNotExist">File:\n{0}\ndoes not exist!</string>
+	<!-- M -->
+	<string Field="MediaType">Media Type</string>
+	<string Field="Message">Message</string>
+	<!-- M -->
+	<string Field="NewAlarm">New Alarm</string>
+	<string Field="NoFilesFound">No sound files were found in {0}.\n\nYou need to add files there,\nto use sound files for alarms.</string>
+	<string Field="NoPlaylistsFound">No playlists were found in {0}.\n\nYou need to add files there,\nto use playlists for alarms.</string>
+	<string Field="NoSnooze">Dismiss snooze</string>
+	<!-- P -->
+	<string Field="Playlist">Playlist</string>
+	<string Field="PlaylistDoesNotExist">Playlist:\n{0}\ndoes not exist!</string>
+	<string Field="PlaylistIsInvalid">Playlist:\n{0}\nis invalid!</string>
+	<!-- P -->
+	<string Field="Recurring">Recurring</string>
+	<string Field="RenameAlarm">Rename</string>
+	<!-- S -->
+	<string Field="SnoozeForXMinutes">Snooze for {0} minutes.</string>
+	<string Field="SaveAlarm">Save</string>
+	<string Field="SnoozeActive">Snooze active</string>
+	<!-- W -->
+	<string Field="WakeupPC">Wake up computer for this alarm</string>
+</strings>

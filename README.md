@@ -28,3 +28,8 @@ msbuild MyAlarm/MyAlarm.csproj /t:Rebuild /p:Configuration=Release /p:Platform=A
 * package passes release preflight and smoke test
 
 Origin and licence: see `NOTICE.md`.
+
+## Skins
+
+The package ships only the plugin payload and no `%Skin%` files. The maintained
+MediaPortal 1.39 skins carry this plugin's layouts and media.

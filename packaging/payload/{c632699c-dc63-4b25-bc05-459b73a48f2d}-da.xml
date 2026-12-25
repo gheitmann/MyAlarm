@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- Danish (da) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+  <!-- D -->
+  <string Field="Date">Dato</string>
+  <!-- E -->
+  <string Field="Enabled">Alarm Til</string>
+  <string Field="EnabledOnTheseDays">Tilkoblet på følgende dage</string>
+  <string Field="Error">Fejl</string>
+  <!-- F -->
+  <string Field="FadeInVolume">Hæv lydstyrke</string>
+  <!-- R -->
+  <string Field="Recurring">Gentagende</string>
+  <!-- T -->
+  <string Field="Time">Alarmtidspunkt</string>
+  <!-- W -->
+  <string Field="WakeupPC">Væk PC'en for denne alarm</string>
+</strings>

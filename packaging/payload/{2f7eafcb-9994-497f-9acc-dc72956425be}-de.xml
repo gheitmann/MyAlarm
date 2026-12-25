@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- German (de) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+  <!-- A -->
+  <string Field="Alarm">Wecker</string>
+  <string Field="Alarmdetails">Weckerdetails</string>
+  <!-- D -->
+  <string Field="Date">Datum</string>
+  <string Field="DeleteAlarm">Löschen</string>
+  <string Field="Disabled">Wecker deaktiviert</string>
+  <!-- E -->
+  <string Field="Enabled">Wecker aktiviert</string>  
+  <string Field="EnabledOnTheseDays">An diesen Tagen aktiv</string>
+  <string Field="Error">Fehler</string>
+  <!-- F -->
+  <string Field="FadeInVolume">Lautstärke erhöhen</string>
+  <string Field="File">Datei</string>
+  <!-- M -->
+  <string Field="MediaType">Medientyp</string>
+  <string Field="Message">Nachricht</string>
+  <!-- N -->
+  <string Field="NewAlarm">Neuer Alarm ...</string>
+  <string Field="NoFilesFound">Keine Audiodateien in {0}\ngefunden.\n\nKopiere Audiodateien in Ordner um diese für Wecker zu verwenden.</string>
+  <string Field="NoPlaylistsFound">Keine Wiedergabelisten in {0}\ngefunden.\n\nKopiere Audiodateien in Ordner um diese für Wecker zu verwenden.</string>
+  <string Field="NoSnooze">Keine Schlummerzeit</string>
+  <!-- P -->
+  <string Field="Playlist">Wiedergabeliste</string>
+  <!-- R -->
+  <string Field="Recurring">Wiederholen</string>
+  <string Field="RenameAlarm">Umbenennen</string>
+  <!-- S -->
+  <string Field="SnoozeForXMinutes">Für {0} Minuten schlummern.</string>
+  <!-- T -->
+  <string Field="Time">Weckzeit</string>
+  <!-- W -->
+  <string Field="WakeupPC">MediaPortal aufwecken</string>
+</strings>

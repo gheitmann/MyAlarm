@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- MyAlarm translation file -->
+<!-- Italian (it) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<strings>
+  <!-- D -->
+  <string Field="Date">Data</string>
+  <!-- E -->
+  <string Field="Enabled">Allarme attivo</string>
+  <string Field="EnabledOnTheseDays">Abilitato questi giorni</string>
+  <string Field="Error">Errore</string>
+  <!-- F -->
+  <string Field="FadeInVolume">Aumenta il volume gradualmente</string>
+  <!-- R -->
+  <string Field="Recurring">Ricorrente</string>
+  <!-- T -->
+  <string Field="Time">Orario dell'Allarme</string>
+  <!-- W -->
+  <string Field="WakeupPC">Accendi PC per questo allarme</string>
+</strings>

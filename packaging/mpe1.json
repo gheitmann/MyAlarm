@@ -1,0 +1,83 @@
+{
+  "name": "MyAlarm",
+  "id": "be65661e-0603-4551-99ec-b27234c08403",
+  "version": [
+    3,
+    0,
+    1,
+    0
+  ],
+  "author": "SilentException, chefkoch",
+  "homepage": "http://wiki.team-mediaportal.com/Extensions-Plugins/MyAlarm",
+  "forum_page": "http://forum.team-mediaportal.com/myalarm-t76551.html",
+  "description": "The MyAlarm plugin can be used to wake you up at a specified time. It can display a reminder message, play sound files or a playlist at this time. It is a MediaPortal process plugin and works with a MediaPortal client.",
+  "release_date": "2026-12-25T00:00:00",
+  "files": [
+    {
+      "local": "packaging/payload/{61ffa848-0e91-4e19-a742-f4798b502796}-MyAlarm.dll",
+      "dest": "%Plugins%\\windows\\MyAlarm.dll",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{c632699c-dc63-4b25-bc05-459b73a48f2d}-da.xml",
+      "dest": "%Language%\\MyAlarm\\da.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{2f7eafcb-9994-497f-9acc-dc72956425be}-de.xml",
+      "dest": "%Language%\\MyAlarm\\de.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{c1797f4d-06f9-4b96-afeb-6c0497bf2f82}-es.xml",
+      "dest": "%Language%\\MyAlarm\\es.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{eec0cc87-c5f9-4b44-b81f-c89c12fc481e}-fr.xml",
+      "dest": "%Language%\\MyAlarm\\fr.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{75154c32-bcaf-49e0-a187-48a4b149ee43}-he.xml",
+      "dest": "%Language%\\MyAlarm\\he.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{da1a324c-fcb5-4e65-80b0-793d3c9f3073}-it.xml",
+      "dest": "%Language%\\MyAlarm\\it.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{c02ba244-8869-43fb-bd25-63aad0e1292d}-nl.xml",
+      "dest": "%Language%\\MyAlarm\\nl.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{335ab55f-8caf-4598-a2f2-73fe474cd53c}-ru.xml",
+      "dest": "%Language%\\MyAlarm\\ru.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{61d65a07-e970-4b46-b956-686c8018e10f}-sv.xml",
+      "dest": "%Language%\\MyAlarm\\sv.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    },
+    {
+      "local": "packaging/payload/{0efdf4d4-a91f-4256-b885-03c26388deb3}-en.xml",
+      "dest": "%Language%\\MyAlarm\\en.xml",
+      "update": "AlwaysOverwrite",
+      "type": "CopyFile"
+    }
+  ]
+}
