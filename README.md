@@ -33,3 +33,15 @@ Origin and licence: see `NOTICE.md`.
 
 The package ships only the plugin payload and no `%Skin%` files. The maintained
 MediaPortal 1.39 skins carry this plugin's layouts and media.
+
+<!-- final-verification-screenshots -->
+## Screenshots
+
+Curated screenshots from the MediaPortal 1.39 end-to-end verification (MyAlarm, x64, seeded test data):
+
+| Skin | View | Screenshot |
+| --- | --- | --- |
+| Apollo | Main window | ![MyAlarm – Apollo – Main window](docs/screenshots/x64-Apollo-main-01.png) |
+| Apollo | Interaction state | ![MyAlarm – Apollo – Interaction state](docs/screenshots/x64-Apollo-interact-02.png) |
+| Ares | Main window | ![MyAlarm – Ares – Main window](docs/screenshots/x64-Ares-main-01.png) |
+| Ares | Interaction state | ![MyAlarm – Ares – Interaction state](docs/screenshots/x64-Ares-interact-02.png) |
