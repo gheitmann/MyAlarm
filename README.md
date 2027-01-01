@@ -1,5 +1,13 @@
 # MyAlarm
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MyAlarm/
+- Original author(s): SilentException, chefkoch
+- Licence: No licence file was found in the original repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 MyAlarm plugin for MediaPortal 1.39 (x86 and x64).
 
 Ported to **MediaPortal 1.39** and built for **x86 and x64**. The plugin assembly is
